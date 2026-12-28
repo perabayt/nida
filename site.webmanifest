@@ -1,0 +1,24 @@
+{
+  "name": "NİDA · Belediyeler için vatandaş ilişkileri",
+  "short_name": "Nida",
+  "lang": "tr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "browser",
+  "background_color": "#0d1907",
+  "theme_color": "#3c6e1f",
+  "icons": [
+    {
+      "src": "simge-kutu-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "simge-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
